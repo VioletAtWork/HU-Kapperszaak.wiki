@@ -3,9 +3,9 @@ Welcome to the HU-Kapperszaak wiki!
 
 Style Guide
 
-___ Primaries ___
-Dark Green|
-#317802
+## Primaries 
+Dark Green| </br>
+#317802 </br>
 rgba(49,120,2,255)
 Light Green|
 #c3e208
