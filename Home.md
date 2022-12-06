@@ -22,7 +22,7 @@ Scrum Master:
 Product Owner:  
 
 ### Sprint 4  
-_(16jan - 27jan)_
+_(16jan - 27jan)_  
 Scrum Master:  
 Product Owner:  
 
