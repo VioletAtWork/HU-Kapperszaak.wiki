@@ -1,6 +1,23 @@
 Welcome to the HU-Kapperszaak wiki!
 
 
+# Sprint Overzicht
+
+## Sprints
+
+### Sprint 1 (21nov - 2dec)  
+Scrum Master: Owens Holliman  
+Product Owner: Owens Holliman  
+
+
+### Sprint 2 (5dec - 16dec)  
+
+### Sprint 3 (19dec - 13jan)  
+
+### Sprint 4 (16jan - 27jan)  
+
+
+
 # Style Guide
 
 ## Primaries
@@ -67,17 +84,3 @@ Off White| </br>
 #fcf6dc </br>
 rgba(252,246,220,255) </br>
 
-# Sprint Overzicht
-
-## Sprints
-
-### Sprint 1 (21nov - 2dec)  
-Scrum Master: Owens Holliman  
-Product Owner: Owens Holliman  
-
-
-### Sprint 2 (5dec - 16dec)  
-
-### Sprint 3 (19dec - 13jan)  
-
-### Sprint 4 (16jan - 27jan)  
