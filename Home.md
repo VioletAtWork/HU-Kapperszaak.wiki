@@ -5,17 +5,26 @@ Welcome to the HU-Kapperszaak wiki!
 
 ## Sprints
 
-### Sprint 1 (21nov - 2dec)  
+### Sprint 1
+_(21nov - 2dec)_  
 Scrum Master: Owens Holliman  
 Product Owner: Owens Holliman  
 
 
-### Sprint 2 (5dec - 16dec)  
+### Sprint 2  
+_(5dec - 16dec)_  
+Scrum Master: Roald de Kwant  
+Product Owner: Menno van Wijk  
 
-### Sprint 3 (19dec - 13jan)  
+### Sprint 3   
+_(19dec - 13jan)_  
+Scrum Master:  
+Product Owner:  
 
-### Sprint 4 (16jan - 27jan)  
-
+### Sprint 4  
+_(16jan - 27jan)_
+Scrum Master:  
+Product Owner:  
 
 
 # Style Guide
