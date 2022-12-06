@@ -78,16 +78,6 @@ Product Owner: Owens Holliman
 
 ### Sprint 2 (5dec - 16dec)  
 
-### Sprint 3 (19dec - 23dec && 9jan - 13jan)  
-
-### Sprint 4 (16jan - 27jan)  
-
-## Product Owners
-
-### Sprint 1 (21nov - 2dec)  
-
-### Sprint 2 (5dec - 16dec)  
-
-### Sprint 3 (19dec - 23dec && 9jan - 13jan)  
+### Sprint 3 (19dec - 13jan)  
 
 ### Sprint 4 (16jan - 27jan)  
