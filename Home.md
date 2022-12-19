@@ -18,8 +18,8 @@ Product Owner: Menno van Wijk
 
 ### Sprint 3   
 _(19dec - 13jan)_  
-Scrum Master:  
-Product Owner:  
+Scrum Master: Twinkel Soekhoe
+Product Owner: Juda Catsburg
 
 ### Sprint 4  
 _(16jan - 27jan)_  
