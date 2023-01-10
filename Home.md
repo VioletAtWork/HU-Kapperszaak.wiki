@@ -23,8 +23,8 @@ Product Owner: Juda Catsburg
 
 ### Sprint 4  
 _(16jan - 27jan)_  
-Scrum Master:  
-Product Owner:  
+Scrum Master: Timo Brandt
+Product Owner: Twinkel Soekhoe
 
 
 # Style Guide
