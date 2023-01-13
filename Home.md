@@ -90,3 +90,23 @@ Off White
 #fcf6dc  
 rgba(252,246,220,255)  
 
+=============
+
+REGELS VOORDAT JE MERGED:
+
+
+1. EERST DEV naar JOUW branch
+
+2. Conflictis oplossen
+
+ 3. Studio code afsluiten
+
+4. Alles testen
+
+5. DAARNA, jouw BRANCH naar DEV branch
+
+Als het goed is zouden er geen conflicts moeten zijn, behalve een paar aanpassingen van je testing uiteraard.
+
+AUB,  COMMENT JE COMMITS zodat we weten wat je hebt gedaan/veranderd.
+
+
